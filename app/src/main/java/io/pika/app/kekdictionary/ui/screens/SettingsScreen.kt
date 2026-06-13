@@ -44,6 +44,8 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.platform.LocalContext
 import io.pika.app.kekdictionary.Palette
+import io.pika.app.kekdictionary.ui.data.DictionaryRepository
+import io.pika.app.kekdictionary.ui.data.translationDirections
 import io.pika.app.kekdictionary.ui.theme.ThemeMode
 
 /** Replace with your hosted policy before publishing. */

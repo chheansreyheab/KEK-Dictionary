@@ -15,9 +15,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import io.pika.app.kekdictionary.ui.screens.DictionaryEntry
+import io.pika.app.kekdictionary.ui.data.DictionaryEntry
 import io.pika.app.kekdictionary.Palette
-import io.pika.app.kekdictionary.ui.screens.TranslationDirection
+import io.pika.app.kekdictionary.ui.data.TranslationDirection
 
 /**
  * A single lookup result: the source word on top, an arrow, then the target

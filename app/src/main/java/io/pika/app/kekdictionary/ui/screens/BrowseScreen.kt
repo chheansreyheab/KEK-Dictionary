@@ -29,6 +29,8 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import io.pika.app.kekdictionary.Palette
 import io.pika.app.kekdictionary.ui.compenants.EntryCard
+import io.pika.app.kekdictionary.ui.data.DictionaryRepository
+import io.pika.app.kekdictionary.ui.data.translationDirections
 
 @Composable
 fun BrowseScreen(modifier: Modifier = Modifier) {
@@ -60,15 +62,16 @@ fun BrowseScreen(modifier: Modifier = Modifier) {
 
         // Direction selector
         Row(
-            modifier = Modifier.fillMaxWidth(),
+            modifier = Modifier
+                .fillMaxWidth()
+                .horizontalScroll(rememberScrollState()),
             horizontalArrangement = Arrangement.spacedBy(8.dp)
         ) {
             translationDirections.forEachIndexed { index, dir ->
                 FilterPill(
                     label = dir.shortLabel,
                     selected = index == selectedDirection,
-                    onClick = { selectedDirection = index },
-                    modifier = Modifier.weight(1f)
+                    onClick = { selectedDirection = index }
                 )
             }
         }

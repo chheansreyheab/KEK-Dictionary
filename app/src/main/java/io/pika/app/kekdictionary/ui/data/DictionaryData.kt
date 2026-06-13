@@ -1,13 +1,16 @@
-package io.pika.app.kekdictionary.ui.screens
+package io.pika.app.kekdictionary.ui.data
+
+import java.util.Locale
 
 /**
  * The three languages this dictionary bridges.
  * [nativeName] is shown to the user in each language's own script.
+ * [locale] is used by text-to-speech to pronounce the word.
  */
-enum class Language(val displayName: String, val nativeName: String) {
-    ENGLISH("English", "English"),
-    KHMER("Khmer", "ខ្មែរ"),
-    KOREAN("Korean", "한국어")
+enum class Language(val displayName: String, val nativeName: String, val locale: Locale) {
+    ENGLISH("English", "English", Locale.ENGLISH),
+    KHMER("Khmer", "ខ្មែរ", Locale("km", "KH")),
+    KOREAN("Korean", "한국어", Locale.KOREAN)
 }
 
 /**
@@ -18,11 +21,14 @@ data class TranslationDirection(val source: Language, val target: Language) {
     val shortLabel: String get() = "${source.nativeName} → ${target.nativeName}"
 }
 
-/** The three directions requested: EN→KH, EN→KO, KH→KO. */
+/** All six directions across the three languages (fully bidirectional). */
 val translationDirections = listOf(
     TranslationDirection(Language.ENGLISH, Language.KHMER),
     TranslationDirection(Language.ENGLISH, Language.KOREAN),
     TranslationDirection(Language.KHMER, Language.KOREAN),
+    TranslationDirection(Language.KHMER, Language.ENGLISH),
+    TranslationDirection(Language.KOREAN, Language.ENGLISH),
+    TranslationDirection(Language.KOREAN, Language.KHMER),
 )
 
 /**
@@ -147,6 +153,30 @@ object DictionaryRepository {
         DictionaryEntry("How much", "ប៉ុន្មាន", "ponmaan", "얼마", "eolma", "Common"),
         DictionaryEntry("Dog", "ឆ្កែ", "chhkae", "개", "gae", "Common"),
         DictionaryEntry("Cat", "ឆ្មា", "chhma", "고양이", "goyangi", "Common"),
+
+        // --- Phrases (everyday practice sentences) ---
+        DictionaryEntry("How are you?", "តើអ្នកសុខសប្បាយទេ?", "tae neak sok sabbay te?", "어떻게 지내세요?", "eotteoke jinaeseyo?", "Phrases"),
+        DictionaryEntry("What is your name?", "តើអ្នកឈ្មោះអ្វី?", "tae neak chhmuah avey?", "이름이 뭐예요?", "ireumi mwoyeyo?", "Phrases"),
+        DictionaryEntry("Nice to meet you", "រីករាយដែលបានជួប", "rikreay del ban chuop", "만나서 반가워요", "mannaseo bangawoyo", "Phrases"),
+        DictionaryEntry("I don't understand", "ខ្ញុំមិនយល់ទេ", "khnhom min yol te", "이해가 안 돼요", "ihaega an dwaeyo", "Phrases"),
+        DictionaryEntry("How much is this?", "នេះថ្លៃប៉ុន្មាន?", "nih thlai ponmaan?", "이거 얼마예요?", "igeo eolmayeyo?", "Phrases"),
+        DictionaryEntry("Where is the toilet?", "បង្គន់នៅឯណា?", "bangkon nov ae naa?", "화장실이 어디예요?", "hwajangsiri eodiyeyo?", "Phrases"),
+        DictionaryEntry("I'm hungry", "ខ្ញុំឃ្លាន", "khnhom khlean", "배고파요", "baegopayo", "Phrases"),
+        DictionaryEntry("Can you help me?", "តើអ្នកអាចជួយខ្ញុំបានទេ?", "tae neak ach chuoy khnhom ban te?", "도와주실 수 있어요?", "dowajusil su isseoyo?", "Phrases"),
+        DictionaryEntry("I love you", "ខ្ញុំស្រឡាញ់អ្នក", "khnhom sralanh neak", "사랑해요", "saranghaeyo", "Phrases"),
+        DictionaryEntry("Happy birthday", "រីករាយថ្ងៃកំណើត", "rikreay thngai kamnaet", "생일 축하해요", "saengil chukahaeyo", "Phrases"),
+        DictionaryEntry("Good luck", "សំណាងល្អ", "samnang lʼɑɑ", "행운을 빌어요", "haenguneul bireoyo", "Phrases"),
+        DictionaryEntry("See you again", "ជួបគ្នាម្តងទៀត", "chuop knea mdong tiet", "또 만나요", "tto mannayo", "Phrases"),
+
+        // --- Idioms (idiomatic expressions & their equivalents) ---
+        DictionaryEntry("Piece of cake", "ងាយស្រួលណាស់", "ngeay sruol nas", "식은 죽 먹기", "sigeun juk meokgi", "Idioms"),
+        DictionaryEntry("Once in a blue moon", "យូរៗម្តង", "yu yu mdong", "가뭄에 콩 나듯", "gamume kong nadeut", "Idioms"),
+        DictionaryEntry("Like father, like son", "ឪពុកយ៉ាងណាកូនយ៉ាងនោះ", "ovpuk yang naa kon yang nuh", "부전자전", "bujeonjajeon", "Idioms"),
+        DictionaryEntry("Kill two birds with one stone", "បាញ់សត្វពីរនឹងព្រួញមួយ", "banh sat pii nɨng pruonh muoy", "일석이조", "ilseogijo", "Idioms"),
+        DictionaryEntry("Better late than never", "យឺតប្រសើរជាងគ្មាន", "yʉt prɑsaer cheang kmean", "늦어도 안 하는 것보다 낫다", "neujeodo an haneun geotboda natda", "Idioms"),
+        DictionaryEntry("Easier said than done", "និយាយងាយជាងធ្វើ", "niyeay ngeay cheang thvoe", "말이 쉽지", "mari swipji", "Idioms"),
+        DictionaryEntry("No pain, no gain", "គ្មានឈឺគ្មានបាន", "kmean chhɨ kmean ban", "고생 끝에 낙이 온다", "gosaeng kkeute nagi onda", "Idioms"),
+        DictionaryEntry("Practice makes perfect", "ការហ្វឹកហាត់ធ្វើឱ្យពូកែ", "ka fɨk hat thvoe oy puke", "연습이 완벽을 만든다", "yeonseubi wanbyeogeul mandeunda", "Idioms"),
     )
 
     val categories: List<String> = entries.map { it.category }.distinct()
