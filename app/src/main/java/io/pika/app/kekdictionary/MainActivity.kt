@@ -30,6 +30,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
+import io.pika.app.kekdictionary.ui.data.DictionaryRepository
+import io.pika.app.kekdictionary.ui.data.RemoteDictionary
 import io.pika.app.kekdictionary.ui.screens.BrowseScreen
 import io.pika.app.kekdictionary.ui.screens.DictionaryScreen
 import io.pika.app.kekdictionary.ui.screens.SettingsScreen
@@ -52,6 +54,9 @@ val bottomNavItems = listOf(
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        DictionaryRepository.load(applicationContext)
+        // Pull any cloud word-list update in the background; applied next launch.
+        Thread { RemoteDictionary.refresh(applicationContext) }.start()
         enableEdgeToEdge()
         setContent {
             val context = LocalContext.current

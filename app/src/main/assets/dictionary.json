@@ -1,0 +1,982 @@
+[
+  {
+    "english": "Hello",
+    "khmer": "សួស្តី",
+    "khmerRom": "suostei",
+    "korean": "안녕하세요",
+    "koreanRom": "annyeonghaseyo",
+    "pos": "interjection",
+    "ipa": "həˈloʊ",
+    "category": "Greetings"
+  },
+  {
+    "english": "Goodbye",
+    "khmer": "លាហើយ",
+    "khmerRom": "lia haey",
+    "korean": "안녕히 가세요",
+    "koreanRom": "annyeonghi gaseyo",
+    "pos": "interjection",
+    "ipa": "ˌɡʊdˈbaɪ",
+    "category": "Greetings"
+  },
+  {
+    "english": "Thank you",
+    "khmer": "អរគុណ",
+    "khmerRom": "orkun",
+    "korean": "감사합니다",
+    "koreanRom": "gamsahamnida",
+    "pos": "phrase",
+    "ipa": "ˈθæŋk juː",
+    "category": "Greetings"
+  },
+  {
+    "english": "Sorry",
+    "khmer": "សុំទោស",
+    "khmerRom": "som tos",
+    "korean": "죄송합니다",
+    "koreanRom": "joesonghamnida",
+    "pos": "interjection",
+    "ipa": "ˈsɑːri",
+    "category": "Greetings"
+  },
+  {
+    "english": "Please",
+    "khmer": "សូម",
+    "khmerRom": "som",
+    "korean": "주세요",
+    "koreanRom": "juseyo",
+    "pos": "interjection",
+    "ipa": "pliːz",
+    "category": "Greetings"
+  },
+  {
+    "english": "Yes",
+    "khmer": "បាទ/ចាស",
+    "khmerRom": "baat / chaa",
+    "korean": "네",
+    "koreanRom": "ne",
+    "pos": "adverb",
+    "ipa": "jɛs",
+    "category": "Greetings"
+  },
+  {
+    "english": "No",
+    "khmer": "ទេ",
+    "khmerRom": "te",
+    "korean": "아니요",
+    "koreanRom": "aniyo",
+    "pos": "adverb",
+    "ipa": "noʊ",
+    "category": "Greetings"
+  },
+  {
+    "english": "Excuse me",
+    "khmer": "សុំទោសបង",
+    "khmerRom": "som tos bong",
+    "korean": "실례합니다",
+    "koreanRom": "sillyehamnida",
+    "pos": "phrase",
+    "ipa": "ɪkˈskjuːz miː",
+    "category": "Greetings"
+  },
+  {
+    "english": "Welcome",
+    "khmer": "សូមស្វាគមន៍",
+    "khmerRom": "som svakum",
+    "korean": "환영합니다",
+    "koreanRom": "hwanyeonghamnida",
+    "pos": "interjection",
+    "ipa": "ˈwɛlkəm",
+    "category": "Greetings"
+  },
+  {
+    "english": "Mother",
+    "khmer": "ម្តាយ",
+    "khmerRom": "mdaay",
+    "korean": "어머니",
+    "koreanRom": "eomeoni",
+    "pos": "noun",
+    "ipa": "ˈmʌðər",
+    "category": "People"
+  },
+  {
+    "english": "Father",
+    "khmer": "ឪពុក",
+    "khmerRom": "ovpuk",
+    "korean": "아버지",
+    "koreanRom": "abeoji",
+    "pos": "noun",
+    "ipa": "ˈfɑːðər",
+    "category": "People"
+  },
+  {
+    "english": "Friend",
+    "khmer": "មិត្ត",
+    "khmerRom": "mɨt",
+    "korean": "친구",
+    "koreanRom": "chingu",
+    "pos": "noun",
+    "ipa": "frɛnd",
+    "category": "People"
+  },
+  {
+    "english": "Man",
+    "khmer": "បុរស",
+    "khmerRom": "boroh",
+    "korean": "남자",
+    "koreanRom": "namja",
+    "pos": "noun",
+    "ipa": "mæn",
+    "category": "People"
+  },
+  {
+    "english": "Woman",
+    "khmer": "ស្ត្រី",
+    "khmerRom": "strei",
+    "korean": "여자",
+    "koreanRom": "yeoja",
+    "pos": "noun",
+    "ipa": "ˈwʊmən",
+    "category": "People"
+  },
+  {
+    "english": "Child",
+    "khmer": "ក្មេង",
+    "khmerRom": "kmeng",
+    "korean": "아이",
+    "koreanRom": "ai",
+    "pos": "noun",
+    "ipa": "tʃaɪld",
+    "category": "People"
+  },
+  {
+    "english": "Teacher",
+    "khmer": "គ្រូ",
+    "khmerRom": "kru",
+    "korean": "선생님",
+    "koreanRom": "seonsaengnim",
+    "pos": "noun",
+    "ipa": "ˈtiːtʃər",
+    "category": "People"
+  },
+  {
+    "english": "Student",
+    "khmer": "សិស្ស",
+    "khmerRom": "səh",
+    "korean": "학생",
+    "koreanRom": "haksaeng",
+    "pos": "noun",
+    "ipa": "ˈstuːdənt",
+    "category": "People"
+  },
+  {
+    "english": "Name",
+    "khmer": "ឈ្មោះ",
+    "khmerRom": "chhmuah",
+    "korean": "이름",
+    "koreanRom": "ireum",
+    "pos": "noun",
+    "ipa": "neɪm",
+    "category": "People"
+  },
+  {
+    "english": "Water",
+    "khmer": "ទឹក",
+    "khmerRom": "tœk",
+    "korean": "물",
+    "koreanRom": "mul",
+    "pos": "noun",
+    "ipa": "ˈwɔːtər",
+    "category": "Food"
+  },
+  {
+    "english": "Rice",
+    "khmer": "បាយ",
+    "khmerRom": "bay",
+    "korean": "밥",
+    "koreanRom": "bap",
+    "pos": "noun",
+    "ipa": "raɪs",
+    "category": "Food"
+  },
+  {
+    "english": "Food",
+    "khmer": "អាហារ",
+    "khmerRom": "ahar",
+    "korean": "음식",
+    "koreanRom": "eumsik",
+    "pos": "noun",
+    "ipa": "fuːd",
+    "category": "Food"
+  },
+  {
+    "english": "Coffee",
+    "khmer": "កាហ្វេ",
+    "khmerRom": "kafe",
+    "korean": "커피",
+    "koreanRom": "keopi",
+    "pos": "noun",
+    "ipa": "ˈkɔːfi",
+    "category": "Food"
+  },
+  {
+    "english": "Tea",
+    "khmer": "តែ",
+    "khmerRom": "tae",
+    "korean": "차",
+    "koreanRom": "cha",
+    "pos": "noun",
+    "ipa": "tiː",
+    "category": "Food"
+  },
+  {
+    "english": "Egg",
+    "khmer": "ពង",
+    "khmerRom": "pong",
+    "korean": "계란",
+    "koreanRom": "gyeran",
+    "pos": "noun",
+    "ipa": "ɛɡ",
+    "category": "Food"
+  },
+  {
+    "english": "Chicken",
+    "khmer": "មាន់",
+    "khmerRom": "moan",
+    "korean": "닭",
+    "koreanRom": "dak",
+    "pos": "noun",
+    "ipa": "ˈtʃɪkɪn",
+    "category": "Food"
+  },
+  {
+    "english": "Fish",
+    "khmer": "ត្រី",
+    "khmerRom": "trei",
+    "korean": "생선",
+    "koreanRom": "saengseon",
+    "pos": "noun",
+    "ipa": "fɪʃ",
+    "category": "Food"
+  },
+  {
+    "english": "Delicious",
+    "khmer": "ឆ្ងាញ់",
+    "khmerRom": "chhnganh",
+    "korean": "맛있다",
+    "koreanRom": "masitda",
+    "pos": "adjective",
+    "ipa": "dɪˈlɪʃəs",
+    "category": "Food"
+  },
+  {
+    "english": "Eat",
+    "khmer": "ញ៉ាំ",
+    "khmerRom": "nyam",
+    "korean": "먹다",
+    "koreanRom": "meokda",
+    "pos": "verb",
+    "ipa": "iːt",
+    "category": "Food"
+  },
+  {
+    "english": "Drink",
+    "khmer": "ផឹក",
+    "khmerRom": "phœk",
+    "korean": "마시다",
+    "koreanRom": "masida",
+    "pos": "verb",
+    "ipa": "drɪŋk",
+    "category": "Food"
+  },
+  {
+    "english": "One",
+    "khmer": "មួយ",
+    "khmerRom": "muoy",
+    "korean": "하나",
+    "koreanRom": "hana",
+    "pos": "number",
+    "ipa": "wʌn",
+    "category": "Numbers"
+  },
+  {
+    "english": "Two",
+    "khmer": "ពីរ",
+    "khmerRom": "pii",
+    "korean": "둘",
+    "koreanRom": "dul",
+    "pos": "number",
+    "ipa": "tuː",
+    "category": "Numbers"
+  },
+  {
+    "english": "Three",
+    "khmer": "បី",
+    "khmerRom": "bei",
+    "korean": "셋",
+    "koreanRom": "set",
+    "pos": "number",
+    "ipa": "θriː",
+    "category": "Numbers"
+  },
+  {
+    "english": "Four",
+    "khmer": "បួន",
+    "khmerRom": "buon",
+    "korean": "넷",
+    "koreanRom": "net",
+    "pos": "number",
+    "ipa": "fɔːr",
+    "category": "Numbers"
+  },
+  {
+    "english": "Five",
+    "khmer": "ប្រាំ",
+    "khmerRom": "pram",
+    "korean": "다섯",
+    "koreanRom": "daseot",
+    "pos": "number",
+    "ipa": "faɪv",
+    "category": "Numbers"
+  },
+  {
+    "english": "Six",
+    "khmer": "ប្រាំមួយ",
+    "khmerRom": "pram muoy",
+    "korean": "여섯",
+    "koreanRom": "yeoseot",
+    "pos": "number",
+    "ipa": "sɪks",
+    "category": "Numbers"
+  },
+  {
+    "english": "Seven",
+    "khmer": "ប្រាំពីរ",
+    "khmerRom": "pram pii",
+    "korean": "일곱",
+    "koreanRom": "ilgop",
+    "pos": "number",
+    "ipa": "ˈsɛvən",
+    "category": "Numbers"
+  },
+  {
+    "english": "Eight",
+    "khmer": "ប្រាំបី",
+    "khmerRom": "pram bei",
+    "korean": "여덟",
+    "koreanRom": "yeodeol",
+    "pos": "number",
+    "ipa": "eɪt",
+    "category": "Numbers"
+  },
+  {
+    "english": "Nine",
+    "khmer": "ប្រាំបួន",
+    "khmerRom": "pram buon",
+    "korean": "아홉",
+    "koreanRom": "ahop",
+    "pos": "number",
+    "ipa": "naɪn",
+    "category": "Numbers"
+  },
+  {
+    "english": "Ten",
+    "khmer": "ដប់",
+    "khmerRom": "dop",
+    "korean": "열",
+    "koreanRom": "yeol",
+    "pos": "number",
+    "ipa": "tɛn",
+    "category": "Numbers"
+  },
+  {
+    "english": "Today",
+    "khmer": "ថ្ងៃនេះ",
+    "khmerRom": "thngai nih",
+    "korean": "오늘",
+    "koreanRom": "oneul",
+    "pos": "adverb",
+    "ipa": "təˈdeɪ",
+    "category": "Time"
+  },
+  {
+    "english": "Tomorrow",
+    "khmer": "ថ្ងៃស្អែក",
+    "khmerRom": "thngai sʼaek",
+    "korean": "내일",
+    "koreanRom": "naeil",
+    "pos": "adverb",
+    "ipa": "təˈmɔːroʊ",
+    "category": "Time"
+  },
+  {
+    "english": "Yesterday",
+    "khmer": "ម្សិលមិញ",
+    "khmerRom": "msel minh",
+    "korean": "어제",
+    "koreanRom": "eoje",
+    "pos": "adverb",
+    "ipa": "ˈjɛstərdeɪ",
+    "category": "Time"
+  },
+  {
+    "english": "Day",
+    "khmer": "ថ្ងៃ",
+    "khmerRom": "thngai",
+    "korean": "날",
+    "koreanRom": "nal",
+    "pos": "noun",
+    "ipa": "deɪ",
+    "category": "Time"
+  },
+  {
+    "english": "Night",
+    "khmer": "យប់",
+    "khmerRom": "yup",
+    "korean": "밤",
+    "koreanRom": "bam",
+    "pos": "noun",
+    "ipa": "naɪt",
+    "category": "Time"
+  },
+  {
+    "english": "Morning",
+    "khmer": "ព្រឹក",
+    "khmerRom": "prɨk",
+    "korean": "아침",
+    "koreanRom": "achim",
+    "pos": "noun",
+    "ipa": "ˈmɔːrnɪŋ",
+    "category": "Time"
+  },
+  {
+    "english": "Evening",
+    "khmer": "ល្ងាច",
+    "khmerRom": "lngeac",
+    "korean": "저녁",
+    "koreanRom": "jeonyeok",
+    "pos": "noun",
+    "ipa": "ˈiːvnɪŋ",
+    "category": "Time"
+  },
+  {
+    "english": "Time",
+    "khmer": "ពេលវេលា",
+    "khmerRom": "pel vela",
+    "korean": "시간",
+    "koreanRom": "sigan",
+    "pos": "noun",
+    "ipa": "taɪm",
+    "category": "Time"
+  },
+  {
+    "english": "House",
+    "khmer": "ផ្ទះ",
+    "khmerRom": "phteah",
+    "korean": "집",
+    "koreanRom": "jip",
+    "pos": "noun",
+    "ipa": "haʊs",
+    "category": "Places"
+  },
+  {
+    "english": "School",
+    "khmer": "សាលា",
+    "khmerRom": "sala",
+    "korean": "학교",
+    "koreanRom": "hakgyo",
+    "pos": "noun",
+    "ipa": "skuːl",
+    "category": "Places"
+  },
+  {
+    "english": "Market",
+    "khmer": "ផ្សារ",
+    "khmerRom": "phsar",
+    "korean": "시장",
+    "koreanRom": "sijang",
+    "pos": "noun",
+    "ipa": "ˈmɑːrkɪt",
+    "category": "Places"
+  },
+  {
+    "english": "Hospital",
+    "khmer": "មន្ទីរពេទ្យ",
+    "khmerRom": "montir pet",
+    "korean": "병원",
+    "koreanRom": "byeongwon",
+    "pos": "noun",
+    "ipa": "ˈhɑːspɪtl",
+    "category": "Places"
+  },
+  {
+    "english": "Hotel",
+    "khmer": "សណ្ឋាគារ",
+    "khmerRom": "santhakea",
+    "korean": "호텔",
+    "koreanRom": "hotel",
+    "pos": "noun",
+    "ipa": "hoʊˈtɛl",
+    "category": "Places"
+  },
+  {
+    "english": "Airport",
+    "khmer": "ព្រលានយន្តហោះ",
+    "khmerRom": "prolean yon thaoh",
+    "korean": "공항",
+    "koreanRom": "gonghang",
+    "pos": "noun",
+    "ipa": "ˈɛərpɔːrt",
+    "category": "Places"
+  },
+  {
+    "english": "Toilet",
+    "khmer": "បង្គន់",
+    "khmerRom": "bangkon",
+    "korean": "화장실",
+    "koreanRom": "hwajangsil",
+    "pos": "noun",
+    "ipa": "ˈtɔɪlɪt",
+    "category": "Places"
+  },
+  {
+    "english": "Country",
+    "khmer": "ប្រទេស",
+    "khmerRom": "prɑteh",
+    "korean": "나라",
+    "koreanRom": "nara",
+    "pos": "noun",
+    "ipa": "ˈkʌntri",
+    "category": "Places"
+  },
+  {
+    "english": "Car",
+    "khmer": "ឡាន",
+    "khmerRom": "laan",
+    "korean": "자동차",
+    "koreanRom": "jadongcha",
+    "pos": "noun",
+    "ipa": "kɑːr",
+    "category": "Places"
+  },
+  {
+    "english": "Love",
+    "khmer": "ស្រឡាញ់",
+    "khmerRom": "sralanh",
+    "korean": "사랑",
+    "koreanRom": "sarang",
+    "pos": "noun",
+    "ipa": "lʌv",
+    "category": "Common"
+  },
+  {
+    "english": "Good",
+    "khmer": "ល្អ",
+    "khmerRom": "lʼɑɑ",
+    "korean": "좋다",
+    "koreanRom": "jota",
+    "pos": "adjective",
+    "ipa": "ɡʊd",
+    "category": "Common"
+  },
+  {
+    "english": "Bad",
+    "khmer": "អាក្រក់",
+    "khmerRom": "akrok",
+    "korean": "나쁘다",
+    "koreanRom": "nappeuda",
+    "pos": "adjective",
+    "ipa": "bæd",
+    "category": "Common"
+  },
+  {
+    "english": "Big",
+    "khmer": "ធំ",
+    "khmerRom": "thom",
+    "korean": "크다",
+    "koreanRom": "keuda",
+    "pos": "adjective",
+    "ipa": "bɪɡ",
+    "category": "Common"
+  },
+  {
+    "english": "Small",
+    "khmer": "តូច",
+    "khmerRom": "touch",
+    "korean": "작다",
+    "koreanRom": "jakda",
+    "pos": "adjective",
+    "ipa": "smɔːl",
+    "category": "Common"
+  },
+  {
+    "english": "Hot",
+    "khmer": "ក្តៅ",
+    "khmerRom": "kdav",
+    "korean": "뜨겁다",
+    "koreanRom": "tteugeopda",
+    "pos": "adjective",
+    "ipa": "hɑːt",
+    "category": "Common"
+  },
+  {
+    "english": "Cold",
+    "khmer": "ត្រជាក់",
+    "khmerRom": "trojeak",
+    "korean": "차갑다",
+    "koreanRom": "chagapda",
+    "pos": "adjective",
+    "ipa": "koʊld",
+    "category": "Common"
+  },
+  {
+    "english": "Happy",
+    "khmer": "សប្បាយ",
+    "khmerRom": "sabbay",
+    "korean": "행복하다",
+    "koreanRom": "haengbokhada",
+    "pos": "adjective",
+    "ipa": "ˈhæpi",
+    "category": "Common"
+  },
+  {
+    "english": "Beautiful",
+    "khmer": "ស្អាត",
+    "khmerRom": "sʼaat",
+    "korean": "아름답다",
+    "koreanRom": "areumdapda",
+    "pos": "adjective",
+    "ipa": "ˈbjuːtɪfl",
+    "category": "Common"
+  },
+  {
+    "english": "Money",
+    "khmer": "លុយ",
+    "khmerRom": "luy",
+    "korean": "돈",
+    "koreanRom": "don",
+    "pos": "noun",
+    "ipa": "ˈmʌni",
+    "category": "Common"
+  },
+  {
+    "english": "Book",
+    "khmer": "សៀវភៅ",
+    "khmerRom": "siev phov",
+    "korean": "책",
+    "koreanRom": "chaek",
+    "pos": "noun",
+    "ipa": "bʊk",
+    "category": "Common",
+    "senses": [
+      {
+        "pos": "verb",
+        "english": "to reserve",
+        "khmer": "កក់",
+        "khmerRom": "kak",
+        "korean": "예약하다",
+        "koreanRom": "yeyakhada"
+      }
+    ]
+  },
+  {
+    "english": "Work",
+    "khmer": "ការងារ",
+    "khmerRom": "kangea",
+    "korean": "일",
+    "koreanRom": "il",
+    "pos": "noun",
+    "ipa": "wɜːrk",
+    "category": "Common",
+    "senses": [
+      {
+        "pos": "verb",
+        "english": "to work",
+        "khmer": "ធ្វើការ",
+        "khmerRom": "thvoe ka",
+        "korean": "일하다",
+        "koreanRom": "ilhada"
+      }
+    ]
+  },
+  {
+    "english": "Go",
+    "khmer": "ទៅ",
+    "khmerRom": "tɨv",
+    "korean": "가다",
+    "koreanRom": "gada",
+    "pos": "verb",
+    "ipa": "ɡoʊ",
+    "category": "Common"
+  },
+  {
+    "english": "Come",
+    "khmer": "មក",
+    "khmerRom": "mɔɔk",
+    "korean": "오다",
+    "koreanRom": "oda",
+    "pos": "verb",
+    "ipa": "kʌm",
+    "category": "Common"
+  },
+  {
+    "english": "Sleep",
+    "khmer": "គេង",
+    "khmerRom": "keng",
+    "korean": "자다",
+    "koreanRom": "jada",
+    "pos": "verb",
+    "ipa": "sliːp",
+    "category": "Common"
+  },
+  {
+    "english": "Help",
+    "khmer": "ជួយ",
+    "khmerRom": "chuoy",
+    "korean": "돕다",
+    "koreanRom": "dopda",
+    "pos": "verb",
+    "ipa": "hɛlp",
+    "category": "Common"
+  },
+  {
+    "english": "Where",
+    "khmer": "ឯណា",
+    "khmerRom": "ae naa",
+    "korean": "어디",
+    "koreanRom": "eodi",
+    "pos": "adverb",
+    "ipa": "wɛər",
+    "category": "Common"
+  },
+  {
+    "english": "How much",
+    "khmer": "ប៉ុន្មាន",
+    "khmerRom": "ponmaan",
+    "korean": "얼마",
+    "koreanRom": "eolma",
+    "pos": "phrase",
+    "ipa": "haʊ mʌtʃ",
+    "category": "Common"
+  },
+  {
+    "english": "Dog",
+    "khmer": "ឆ្កែ",
+    "khmerRom": "chhkae",
+    "korean": "개",
+    "koreanRom": "gae",
+    "pos": "noun",
+    "ipa": "dɔːɡ",
+    "category": "Common"
+  },
+  {
+    "english": "Cat",
+    "khmer": "ឆ្មា",
+    "khmerRom": "chhma",
+    "korean": "고양이",
+    "koreanRom": "goyangi",
+    "pos": "noun",
+    "ipa": "kæt",
+    "category": "Common"
+  },
+  {
+    "english": "How are you?",
+    "khmer": "តើអ្នកសុខសប្បាយទេ?",
+    "khmerRom": "tae neak sok sabbay te?",
+    "korean": "어떻게 지내세요?",
+    "koreanRom": "eotteoke jinaeseyo?",
+    "pos": "phrase",
+    "ipa": "",
+    "category": "Phrases"
+  },
+  {
+    "english": "What is your name?",
+    "khmer": "តើអ្នកឈ្មោះអ្វី?",
+    "khmerRom": "tae neak chhmuah avey?",
+    "korean": "이름이 뭐예요?",
+    "koreanRom": "ireumi mwoyeyo?",
+    "pos": "phrase",
+    "ipa": "",
+    "category": "Phrases"
+  },
+  {
+    "english": "Nice to meet you",
+    "khmer": "រីករាយដែលបានជួប",
+    "khmerRom": "rikreay del ban chuop",
+    "korean": "만나서 반가워요",
+    "koreanRom": "mannaseo bangawoyo",
+    "pos": "phrase",
+    "ipa": "",
+    "category": "Phrases"
+  },
+  {
+    "english": "I don't understand",
+    "khmer": "ខ្ញុំមិនយល់ទេ",
+    "khmerRom": "khnhom min yol te",
+    "korean": "이해가 안 돼요",
+    "koreanRom": "ihaega an dwaeyo",
+    "pos": "phrase",
+    "ipa": "",
+    "category": "Phrases"
+  },
+  {
+    "english": "How much is this?",
+    "khmer": "នេះថ្លៃប៉ុន្មាន?",
+    "khmerRom": "nih thlai ponmaan?",
+    "korean": "이거 얼마예요?",
+    "koreanRom": "igeo eolmayeyo?",
+    "pos": "phrase",
+    "ipa": "",
+    "category": "Phrases"
+  },
+  {
+    "english": "Where is the toilet?",
+    "khmer": "បង្គន់នៅឯណា?",
+    "khmerRom": "bangkon nov ae naa?",
+    "korean": "화장실이 어디예요?",
+    "koreanRom": "hwajangsiri eodiyeyo?",
+    "pos": "phrase",
+    "ipa": "",
+    "category": "Phrases"
+  },
+  {
+    "english": "I'm hungry",
+    "khmer": "ខ្ញុំឃ្លាន",
+    "khmerRom": "khnhom khlean",
+    "korean": "배고파요",
+    "koreanRom": "baegopayo",
+    "pos": "phrase",
+    "ipa": "",
+    "category": "Phrases"
+  },
+  {
+    "english": "Can you help me?",
+    "khmer": "តើអ្នកអាចជួយខ្ញុំបានទេ?",
+    "khmerRom": "tae neak ach chuoy khnhom ban te?",
+    "korean": "도와주실 수 있어요?",
+    "koreanRom": "dowajusil su isseoyo?",
+    "pos": "phrase",
+    "ipa": "",
+    "category": "Phrases"
+  },
+  {
+    "english": "I love you",
+    "khmer": "ខ្ញុំស្រឡាញ់អ្នក",
+    "khmerRom": "khnhom sralanh neak",
+    "korean": "사랑해요",
+    "koreanRom": "saranghaeyo",
+    "pos": "phrase",
+    "ipa": "",
+    "category": "Phrases"
+  },
+  {
+    "english": "Happy birthday",
+    "khmer": "រីករាយថ្ងៃកំណើត",
+    "khmerRom": "rikreay thngai kamnaet",
+    "korean": "생일 축하해요",
+    "koreanRom": "saengil chukahaeyo",
+    "pos": "phrase",
+    "ipa": "",
+    "category": "Phrases"
+  },
+  {
+    "english": "Good luck",
+    "khmer": "សំណាងល្អ",
+    "khmerRom": "samnang lʼɑɑ",
+    "korean": "행운을 빌어요",
+    "koreanRom": "haenguneul bireoyo",
+    "pos": "phrase",
+    "ipa": "",
+    "category": "Phrases"
+  },
+  {
+    "english": "See you again",
+    "khmer": "ជួបគ្នាម្តងទៀត",
+    "khmerRom": "chuop knea mdong tiet",
+    "korean": "또 만나요",
+    "koreanRom": "tto mannayo",
+    "pos": "phrase",
+    "ipa": "",
+    "category": "Phrases"
+  },
+  {
+    "english": "Piece of cake",
+    "khmer": "ងាយស្រួលណាស់",
+    "khmerRom": "ngeay sruol nas",
+    "korean": "식은 죽 먹기",
+    "koreanRom": "sigeun juk meokgi",
+    "pos": "phrase",
+    "ipa": "",
+    "category": "Idioms"
+  },
+  {
+    "english": "Once in a blue moon",
+    "khmer": "យូរៗម្តង",
+    "khmerRom": "yu yu mdong",
+    "korean": "가뭄에 콩 나듯",
+    "koreanRom": "gamume kong nadeut",
+    "pos": "phrase",
+    "ipa": "",
+    "category": "Idioms"
+  },
+  {
+    "english": "Like father, like son",
+    "khmer": "ឪពុកយ៉ាងណាកូនយ៉ាងនោះ",
+    "khmerRom": "ovpuk yang naa kon yang nuh",
+    "korean": "부전자전",
+    "koreanRom": "bujeonjajeon",
+    "pos": "phrase",
+    "ipa": "",
+    "category": "Idioms"
+  },
+  {
+    "english": "Kill two birds with one stone",
+    "khmer": "បាញ់សត្វពីរនឹងព្រួញមួយ",
+    "khmerRom": "banh sat pii nɨng pruonh muoy",
+    "korean": "일석이조",
+    "koreanRom": "ilseogijo",
+    "pos": "phrase",
+    "ipa": "",
+    "category": "Idioms"
+  },
+  {
+    "english": "Better late than never",
+    "khmer": "យឺតប្រសើរជាងគ្មាន",
+    "khmerRom": "yʉt prɑsaer cheang kmean",
+    "korean": "늦어도 안 하는 것보다 낫다",
+    "koreanRom": "neujeodo an haneun geotboda natda",
+    "pos": "phrase",
+    "ipa": "",
+    "category": "Idioms"
+  },
+  {
+    "english": "Easier said than done",
+    "khmer": "និយាយងាយជាងធ្វើ",
+    "khmerRom": "niyeay ngeay cheang thvoe",
+    "korean": "말이 쉽지",
+    "koreanRom": "mari swipji",
+    "pos": "phrase",
+    "ipa": "",
+    "category": "Idioms"
+  },
+  {
+    "english": "No pain, no gain",
+    "khmer": "គ្មានឈឺគ្មានបាន",
+    "khmerRom": "kmean chhɨ kmean ban",
+    "korean": "고생 끝에 낙이 온다",
+    "koreanRom": "gosaeng kkeute nagi onda",
+    "pos": "phrase",
+    "ipa": "",
+    "category": "Idioms"
+  },
+  {
+    "english": "Practice makes perfect",
+    "khmer": "ការហ្វឹកហាត់ធ្វើឱ្យពូកែ",
+    "khmerRom": "ka fɨk hat thvoe oy puke",
+    "korean": "연습이 완벽을 만든다",
+    "koreanRom": "yeonseubi wanbyeogeul mandeunda",
+    "pos": "phrase",
+    "ipa": "",
+    "category": "Idioms"
+  }
+]
